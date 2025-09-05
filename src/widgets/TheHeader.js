@@ -4,7 +4,7 @@ class TheHeader extends HTMLElement {
     this.isMenuOpen = false;
 
     this.innerHTML = `
-      <header class="sticky top-0 z-50 w-full">
+      <header class="fixed top-0 z-50 w-full">
         <div class="border-stroke-light 3xl:px-18 relative z-30 flex items-center justify-between border-b bg-white px-11 py-8 xl:py-9 2xl:px-16">
           <img src="/svg/logo.svg" alt="company logo" >
           <nav class="3xl:gap-12 hidden gap-7 xl:flex 2xl:gap-11" aria-label="desktopNavigation">

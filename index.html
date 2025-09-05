@@ -30,10 +30,8 @@
 
   <body class="flex h-screen flex-col justify-between">
     <!-- NAVBAR -->
-    <div>
-      <the-header />
-    </div>
-    <main class="2xl:flex justify-center items-center">
+    <the-header></the-header>
+    <main class="2xl:flex justify-center items-center mt-[60px]">
       <!--Swiper -->
       <swiper-container
         slides-per-view="1"
@@ -77,11 +75,7 @@
                 bez kompromisów - z łatwym dostępem do miejskich udogodnień.
               </p>
               <div class="pt-8 lg:pt-13">
-                <button
-                  class="px-6 py-3 bg-blue-600 text-white rounded-lg flex items-center gap-2"
-                >
-                  <base-button is-blue with-icon>Poznaj szczegóły</base-button>
-                </button>
+                <base-button is-blue with-icon>Poznaj szczegóły</base-button>
               </div>
               <div
                 class="flex items-center justify-center gap-5 lg:justify-start lg:pt-15"
@@ -169,9 +163,7 @@
     </main>
 
     <!-- FOOTER -->
-    <div>
-      <the-footer />
-    </div>
+    <the-footer></the-footer>
 
     <script type="module" src="/src/main.js"></script>
   </body>
