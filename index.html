@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src//assets/styles/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Testowe zadanie crafton" />
+    <link
+      href="https://api.fontshare.com/css?f[]=clash-display@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Crafton zadanie testowe</title>
+
+    <!-- Components -->
+    <script src="/src/widgets/TheHeader.js" type="module"></script>
+    <script src="/src/widgets/TheFooter.js" type="module"></script>
+    <script src="/src/components/BaseButton.js" type="module"></script>
+    <script src="/src/components/LinkButton.js" type="module"></script>
+
+    <!-- Scripts -->
+    <script src="/src/scripts/InitSlider.js" type="module"></script>
+  </head>
+
+  <body class="flex h-screen flex-col justify-between">
+    <!-- NAVBAR -->
+    <div>
+      <the-header />
+    </div>
+    <main class="2xl:flex justify-center items-center">
+      <!--Swiper -->
+      <swiper-container
+        slides-per-view="1"
+        space-between="24"
+        class="3xl:!px-18 !px-11 2xl:!px-16 max-w-[1440px]"
+        breakpoints='{
+          "1280": { "spaceBetween": 56 },
+           "1440": { "spaceBetween": 80 }
+        }'
+      >
+        <!-- SWIPER CARD -->
+        <swiper-slide class="max-w-[1280px]">
+          <div
+            class="border-stroke flex flex-col overflow-hidden rounded-lg border lg:flex-row-reverse xl:gap-13"
+          >
+            <img
+              src="/photos/slidePhoto.webp"
+              alt="Poznań Park"
+              class="object-cover lg:w-[55%] xl:object-fill 2xl:w-[738px]"
+            />
+            <div class="flex flex-col gap-5 p-10 xl:justify-end xl:p-14">
+              <span
+                class="text-dark d-headline-h5 flex items-center gap-5 xl:mt-11"
+              >
+                <div
+                  class="bg-surface-medium border-stroke-subtle group active:bg-stroke-subtle flex h-[50px] w-[50px] items-center justify-center rounded-full border-[7px] transition-colors duration-200 active:border-none"
+                >
+                  <img
+                    src="/svg/location.svg"
+                    alt="location interactive icon"
+                    class="fill-primary group-hover:fill-surface-alt group-active:fill-primary transition-colors duration-200"
+                  />
+                </div>
+                Poznań 20-300
+              </span>
+              <h2 class="text-dark d-headline-h2">Poznań Park</h2>
+              <p class="d-body-regular-l text-text">
+                Poznań Park to kameralne osiedle nowoczesnych domów, które
+                harmonijnie łączy komfort życia z bliskością natury. Położone
+                zaledwie 10 minut od centrum Poznania, oferuje ciszę i zieleń
+                bez kompromisów - z łatwym dostępem do miejskich udogodnień.
+              </p>
+              <div class="pt-8 lg:pt-13">
+                <button
+                  class="px-6 py-3 bg-blue-600 text-white rounded-lg flex items-center gap-2"
+                >
+                  <base-button is-blue with-icon>Poznaj szczegóły</base-button>
+                </button>
+              </div>
+              <div
+                class="flex items-center justify-center gap-5 lg:justify-start lg:pt-15"
+              >
+                <button
+                  class="border-dark flex h-[53px] w-[53px] cursor-pointer items-center justify-center rounded-full border"
+                  data-prev
+                >
+                  <img
+                    src="/svg/slideArrow.svg"
+                    alt="prev slide button"
+                    class="rotate-180"
+                  />
+                </button>
+                <button
+                  class="border-dark flex h-[53px] w-[53px] cursor-pointer items-center justify-center rounded-full border"
+                  data-next
+                >
+                  <img src="/svg/slideArrow.svg" alt="next slide button" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </swiper-slide>
+
+        <!-- SWIPER CARD -->
+        <swiper-slide>
+          <div
+            class="border-stroke flex flex-col overflow-hidden rounded-lg border lg:flex-row-reverse xl:gap-13"
+          >
+            <img
+              src="/photos/slidePhoto.webp"
+              alt="Poznań Park"
+              class="object-cover lg:w-[55%] xl:object-fill 2xl:w-[738px]"
+            />
+            <div class="flex flex-col gap-5 p-10 xl:justify-end xl:p-14">
+              <span
+                class="text-dark d-headline-h5 flex items-center gap-5 xl:mt-11"
+              >
+                <div
+                  class="bg-surface-medium border-stroke-subtle group active:bg-stroke-subtle flex h-[50px] w-[50px] items-center justify-center rounded-full border-[7px] transition-colors duration-200 active:border-none"
+                >
+                  <img
+                    src="/svg/location.svg"
+                    alt="location interactive icon"
+                    class="fill-primary group-hover:fill-surface-alt group-active:fill-primary transition-colors duration-200"
+                  />
+                </div>
+                Poznań 20-300
+              </span>
+              <h2 class="text-dark d-headline-h2">Poznań Park</h2>
+              <p class="d-body-regular-l text-text">
+                Poznań Park to kameralne osiedle nowoczesnych domów, które
+                harmonijnie łączy komfort życia z bliskością natury. Położone
+                zaledwie 10 minut od centrum Poznania, oferuje ciszę i zieleń
+                bez kompromisów - z łatwym dostępem do miejskich udogodnień.
+              </p>
+              <div class="pt-8 lg:pt-13">
+                <base-button is-blue with-icon>Poznaj szczegóły</base-button>
+              </div>
+              <div
+                class="flex items-center justify-center gap-5 lg:justify-start lg:pt-15"
+              >
+                <button
+                  class="border-dark flex h-[53px] w-[53px] cursor-pointer items-center justify-center rounded-full border"
+                  data-prev
+                >
+                  <img
+                    src="/svg/slideArrow.svg"
+                    alt="prev slide button"
+                    class="rotate-180"
+                  />
+                </button>
+                <button
+                  class="border-dark flex h-[53px] w-[53px] cursor-pointer items-center justify-center rounded-full border"
+                  data-next
+                >
+                  <img src="/svg/slideArrow.svg" alt="next slide button" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </swiper-slide>
+      </swiper-container>
+    </main>
+
+    <!-- FOOTER -->
+    <div>
+      <the-footer />
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
